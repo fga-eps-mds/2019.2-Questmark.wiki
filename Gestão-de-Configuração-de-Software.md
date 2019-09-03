@@ -9,20 +9,61 @@ Este documento tem como finalidade fornecer apoio para o desenvolvimento de soft
 Os *commits* devem ser escritos em portugês, iniciando o comentário com o número da *issue* em questão, seguido de uma descrição clara, objetiva e direta o que foi produzido.   
 Deve-se utilizar verbos no particípio, omitir acentuações , iniciar a parte textual com letra maiúscula e finalizar com ponto final.  
 Exemplo :  
-~~~
-[#<Id da issue>]<Comentário.>  
-   
-[#12]Topico 2.1 adicionado ao documento.
-~~~  
 
-# Referências
-~~~
-PRESSMAN, Roger S. (1995). Engenharia de Software. São Paulo : Pearson Makron Books
-~~~
+>[#<Id da issue>]<Comentário.>  
+>  
+>[#12]Topico 2.1 adicionado ao documento.
+
+   
+### 2.2 Política de Branches  
+
+O *workflow* do projeto será baseado no [GitFlow](https://nvie.com/posts/a-successful-git-branching-model/).
+
+![Falha ao carregar imagem](https://tinyurl.com/yynd442m)
+
+O repositório será composto de :  
+* Branch **MASTER** : 
+  * Será a branch estável do projeto;
+  * **Nunca** deve receber *commits* diretamente;
+  * Modificações na **MASTER** deverão vir, via *merge*, da *branch* **DEVELOP**.  
+
+* Branch **DEVELOP** :  
+    * Receberá as *features* que foram concluídas; 
+    * **Nunca** deve receber *commits* diretamente;
+    * Modificações na **DEVELOP** deverão vir, via *merge*, das *branches* de *features* que foram concluídas;
+    * A *branch* fará *merge* na **MASTER** quando estiver estável e pronta para *release*.  
+  
+* Branches **FEATURE** :
+    * Destinadas para a criação de novas funcionalidades e correção de *bugs*;
+    * Devem ser baseadas na *branch* **DEVELOP** e não a **MASTER**;
+    * O nome da *branch* deverá seguir o padrão :
+     > <Número da issue relacionada>-<Propósito-da-branch> 
+     >      
+     > 12-Definir-politica-de-branches
+
+* Branches **FIX** :
+    * Destinadas para a solução **imediata** de *bugs*;
+    * Nomear conforme o padrão :
+    > fix-*bug*/issue  
+    >
+    >fix-falha-Login  
+    >fix-12-Falha-Login
+
+* Branches **PLAYGROUND** :
+    * Destinadas para criar e testar novas ideias;
+    * A princípio não entrarão como *features*;
+    * Nomear conforme o padrão :
+    > playground-Ideia-incrivel  
+    > playground-Testando-ideia-genial
+
+## Referências
+ 
+>PRESSMAN, Roger S. (1995). Engenharia de Software. São Paulo : Pearson Makron Books  
+
 
 ## Histórico de Revisão
 |Data|Versão|Descrição|Autor(es)|  
 |:---:|:---:|:---:|:---|   
-|02/09/2019|0.1| Criação do documento| Nícalo Ribeiro
-|02/09/2019|0.2| Adição da Introdução e Política de *commits*| Nícalo Ribeiro
+|02/09/2019|0.1| Criação do documento| Nícalo Ribeiro|
+|02/09/2019|0.2| Adição da Introdução , Política de *commits* e Política de *branches* | Nícalo Ribeiro|
 
