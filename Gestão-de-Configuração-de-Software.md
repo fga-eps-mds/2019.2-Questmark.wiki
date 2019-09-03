@@ -19,7 +19,7 @@ Exemplo :
 
 O *workflow* do projeto será baseado no [GitFlow](https://nvie.com/posts/a-successful-git-branching-model/).
 
-![Falha ao carregar imagem](https://tinyurl.com/yynd442m)
+![Falha ao carregar imagem.](https://tinyurl.com/yynd442m)
 
 O repositório será composto de :  
 * Branch **MASTER** : 
@@ -36,25 +36,28 @@ O repositório será composto de :
 * Branches **FEATURE** :
     * Destinadas para a criação de novas funcionalidades e correção de *bugs*;
     * Devem ser baseadas na *branch* **DEVELOP** e não a **MASTER**;
-    * O nome da *branch* deverá seguir o padrão :
-     > <Número da issue relacionada>-<Propósito-da-branch> 
-     >      
-     > 12-Definir-politica-de-branches
+    * O nome da *branch* deverá seguir o padrão :  
+  
+> <Número da issue relacionada>-<Propósito-da-branch> 
+>      
+> 12-Definir-politica-de-branches
 
 * Branches **FIX** :
     * Destinadas para a solução **imediata** de *bugs*;
-    * Nomear conforme o padrão :
-    > fix-*bug*/issue  
-    >
-    >fix-falha-Login  
-    >fix-12-Falha-Login
+    * Nomear conforme o padrão :  
 
+> fix-*bug*/issue  
+>
+>fix-falha-Login  
+>fix-12-Falha-Login    
+  
 * Branches **PLAYGROUND** :
     * Destinadas para criar e testar novas ideias;
     * A princípio não entrarão como *features*;
-    * Nomear conforme o padrão :
-    > playground-Ideia-incrivel  
-    > playground-Testando-ideia-genial
+    * Nomear conforme o padrão :  
+  
+> playground-Ideia-incrivel  
+> playground-Testando-ideia-genial
 
 ## Referências
  
