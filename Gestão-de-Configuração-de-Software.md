@@ -19,7 +19,7 @@ Exemplo :
 
 O *workflow* do projeto será baseado no [GitFlow](https://nvie.com/posts/a-successful-git-branching-model/).
 
-![Falha ao carregar imagem.](https://tinyurl.com/yynd442m)
+![Falha ao carregar imagem.](https://camo.githubusercontent.com/b12ce8394edc7e0f5d1e92b63bd64642e2ade5ee/687474703a2f2f692e696d6775722e636f6d2f357946774848492e706e67)
 
 O repositório será composto de :  
 * Branch **MASTER** : 
