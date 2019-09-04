@@ -59,6 +59,21 @@ O repositório será composto de :
 > playground-Ideia-incrivel  
 > playground-Testando-ideia-genial
 
+## 3. Ferramentas
+|Ferramenta|Descrição|
+|:---:|:---:|
+|Git| Ferramenta de versionamento|
+|GitHub| Ferramenta de hospedagem de respositórios|
+|ZenHub| Extensão com ferramentas de gerenciamento|
+|ReactJS| Biblioteca JS para criação de interfaces de usuário|
+|NodeJS| Interpretador JS no lado dos servidores|
+|ExpressJS| Estrutura de servidor padrão para o NodeJS| 
+|MongoDB| Software de banco de dados |
+|Docker| Ferramenta de virtualização e configuração de ambiente via containers|
+|Docker Compose| Ferramenta para gerenciamento de containers Docker|
+|Telegram| Ferramenta para comunicação |
+|Slack| Ferramenta para comunicação |
+
 ## Referências
  
 >PRESSMAN, Roger S. (1995). Engenharia de Software. São Paulo : Pearson Makron Books  
@@ -66,7 +81,7 @@ O repositório será composto de :
 
 ## Histórico de Revisão
 |Data|Versão|Descrição|Autor(es)|  
-|:---:|:---:|:---:|:---|   
-|02/09/2019|0.1| Criação do documento| Nícalo Ribeiro|
-|02/09/2019|0.2| Adição da Introdução , Política de *commits* e Política de *branches* | Nícalo Ribeiro|
-
+|:---:|:---:|:---:|:---:|   
+|02/09/2019|0.1| Criação do documento| Nícalo Ribeiro |
+|02/09/2019|0.2| Adição dos tópicos Introdução , Política de *commits* e Política de *branches* | Nícalo Ribeiro|
+|03/09/2019| 0.3| Adição do tópico Ferramentas | Nícalo Ribeiro|
